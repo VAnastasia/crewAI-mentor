@@ -125,12 +125,6 @@ crew = Crew(
 result = crew.kickoff()
 ```
 
-## 📚 Примеры
-
-Запустите файл с примерами:
-```bash
-python examples.py
-```
 
 ### Анализ HTML
 ```python
